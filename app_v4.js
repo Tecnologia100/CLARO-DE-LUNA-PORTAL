@@ -15,7 +15,7 @@ let appState = {
     tel: "(+57) 300 000 0000",
     email: "administracion@claro_de_luna.com",
     logoData: null, // Guardará base64
-    sheetsUrl: "",   // URL de Google Apps Script Web App
+    sheetsUrl: "https://script.google.com/macros/s/AKfycbww8NRs9e9Ht9spw3qr6PUJPJZ5C7YGgp3ICaHGtmPGFLPDiopDSmem-6HYb4HwVP9x/exec",   // URL de Google Apps Script Web App
     adminPin: "1234" // PIN por defecto
   },
   spaces: [
